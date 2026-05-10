@@ -1,0 +1,14 @@
+[
+    {
+        "task": "homework",
+        "status": "done"
+    },
+    {
+        "task": "lesson",
+        "status": "done"
+    },
+    {
+        "task": "vazifa",
+        "status": "pending"
+    }
+]
